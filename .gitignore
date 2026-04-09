@@ -4,9 +4,13 @@ config.json
 .mp/youtube_analytics_token.json
 .mp/
 venv/
+.venv/
 Songs/
+Videos/
 google-maps-scraper-0.9.7/
 niche.txt
 *.exe
 auto.sh
 .DS_Store
+*.log
+cron_*.log
